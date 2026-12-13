@@ -2,8 +2,8 @@
 
 ## 7.1 Resolução do exercício de IA
 
-Compare o seu teste do cupom com [solucoes/exercicios.spec.js](../playwright-project/solucoes/exercicios.spec.js)
-(bloco "Bloco 6") e responda:
+A correção do bloco "Bloco 6" será feita em aula. Antes, revise o seu próprio teste do cupom
+e responda:
 
 - Quantas mensagens você gastou com a IA? O que mudaria no primeiro prompt para acertar de primeira?
 - A IA inventou algum locator? Colocou algum `waitForTimeout`?

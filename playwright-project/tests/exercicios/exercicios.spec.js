@@ -1,5 +1,4 @@
 // EXERCÍCIOS - remova o `.fixme` de um teste por vez e implemente.
-// Soluções em ../../solucoes (só olhe depois de tentar!).
 import { test, expect } from '../../fixtures/index.js';
 
 test.describe('Bloco 2 - filtros da home', () => {

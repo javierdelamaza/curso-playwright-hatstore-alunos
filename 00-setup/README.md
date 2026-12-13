@@ -106,8 +106,8 @@ banco PostgreSQL + aplicação.
 
 ```powershell
 cd $HOME\Documents
-git clone https://github.com/javierdelamaza/curso-automacao-playwright-hatstore.git
-cd curso-automacao-playwright-hatstore
+git clone https://github.com/javierdelamaza/curso-playwright-hatstore-alunos.git
+cd curso-playwright-hatstore-alunos
 code .
 ```
 

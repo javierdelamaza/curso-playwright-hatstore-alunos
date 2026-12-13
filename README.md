@@ -28,8 +28,7 @@ Baseado no repositório de aulas [start-aula-playwright](https://github.com/gala
 ├── 06-ia-e-mcp/
 ├── 07-fechamento/
 ├── hatstore-app/                aplicação sob teste (sobe com Podman)
-├── playwright-project/          projeto de automação (onde você programa)
-└── docs/                        Guia do Aluno em PDF
+└── playwright-project/          projeto de automação (onde você programa)
 ```
 
 ## Módulos

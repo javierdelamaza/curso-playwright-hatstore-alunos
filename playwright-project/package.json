@@ -12,7 +12,6 @@
     "test:api": "playwright test tests/api --project=chromium",
     "test:e2e": "playwright test --project=chromium --grep @e2e",
     "test:exercicios": "playwright test tests/exercicios --project=chromium",
-    "test:solucoes": "playwright test --project=solucoes",
     "test:visual": "playwright test --project=visual",
     "test:visual:update": "playwright test --project=visual --update-snapshots",
     "codegen": "playwright codegen http://localhost:8080",

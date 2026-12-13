@@ -129,7 +129,7 @@ cliente de ponta a ponta, dividido em `test.step` (cada passo aparece no relató
 | `npm run test:e2e` | Só os fluxos `@e2e` |
 | `npm run test:visual` / `test:visual:update` | Comparar / gerar baseline visual |
 | `npm run test:all-browsers` | Chromium + Firefox (instale com `npx playwright install firefox`) |
-| `npm run test:exercicios` / `test:solucoes` | Exercícios / soluções |
+| `npm run test:exercicios` | Exercícios dos módulos 02 a 06 |
 
 ## Exercício
 

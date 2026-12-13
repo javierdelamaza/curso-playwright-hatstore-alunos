@@ -40,10 +40,5 @@ export default defineConfig({
       use: { ...devices['Desktop Chrome'] },
       grep: /@visual/,
     },
-    {
-      name: 'solucoes',
-      testDir: './solucoes',
-      use: { ...devices['Desktop Chrome'] },
-    },
   ],
 });

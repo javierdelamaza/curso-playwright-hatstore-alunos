@@ -41,18 +41,17 @@ playwright-project/
 ├── data/                  massa de dados fixa (módulo 04)
 ├── factories/             massa de dados dinâmica (módulo 04)
 ├── api/                   cliente da API e contratos (módulo 05)
-├── tests/
-│   ├── front/             testes de tela
-│   ├── api/               testes de API
-│   └── exercicios/        exercícios (test.fixme)
-└── solucoes/              soluções dos exercícios
+└── tests/
+    ├── front/             testes de tela
+    ├── api/               testes de API
+    └── exercicios/        exercícios (test.fixme)
 ```
 
 Pontos importantes do `playwright.config.js`:
 
 - `baseURL: 'http://localhost:8080'` → no teste basta escrever `page.goto('/')`.
 - `trace: 'on-first-retry'`, `screenshot: 'only-on-failure'`, `video: 'retain-on-failure'` → evidências quando falha.
-- `projects` → `chromium` (padrão), `firefox`, `visual` (módulo 04) e `solucoes`.
+- `projects` → `chromium` (padrão), `firefox` e `visual` (módulo 04).
 
 ## 2.3 Descobrindo locators **sem o código-fonte**: DevTools
 
@@ -160,7 +159,7 @@ Em [tests/exercicios/exercicios.spec.js](../playwright-project/tests/exercicios/
 2. Remova o `.fixme` do teste de **faixa de preço 100 a 130** e implemente.
 3. Rode com `npm run test:exercicios`.
 
-Descubra os locators pelo DevTools ou pelo `codegen`. A solução está em
-`solucoes/exercicios.spec.js`; só olhe depois de tentar.
+Descubra os locators pelo DevTools ou pelo `codegen`. Tente resolver sozinho antes da
+correção em aula.
 
 Próximo módulo: [03 — Padrões e boas práticas](../03-padroes-boas-praticas/README.md)
