@@ -159,7 +159,6 @@ Em [tests/exercicios/exercicios.spec.js](../playwright-project/tests/exercicios/
 2. Remova o `.fixme` do teste de **faixa de preço 100 a 130** e implemente.
 3. Rode com `npm run test:exercicios`.
 
-Descubra os locators pelo DevTools ou pelo `codegen`. Tente resolver sozinho antes da
-correção em aula.
+Descubra os locators pelo DevTools ou pelo `codegen`.
 
 Próximo módulo: [03 — Padrões e boas práticas](../03-padroes-boas-praticas/README.md)
